@@ -2,9 +2,11 @@
 *, *::before, *::after { box-sizing: border-box; }
 html, body { -webkit-text-size-adjust: 100%; min-width: 0 !important; max-width: 100%; }
 body { overflow-x: hidden; }
-.header, .content, .footer, .sea, .tt { width: 100%; max-width: 960px; }
+.header, .content, .footer, .sea, .tt { width: 100%; max-width: 1200px; }
 img { max-width: 100%; height: auto; }
-.container { width: 100%; max-width: 960px; padding-left: 15px; padding-right: 15px; }
+.container { width: 100%; max-width: 1200px; padding-left: 15px; padding-right: 15px; }
+.nav .container { max-width: 1200px; }
+.nav ul { flex-wrap: nowrap; }
 
 /* 站内搜索 */
 .search-page { min-height: 60vh; }
@@ -53,8 +55,8 @@ img { max-width: 100%; height: auto; }
   .nav ul li dl { display: none !important; }
   .search { height: auto; padding: 12px 0; }
   .search .fl, .search .fr { float: none !important; display: block; width: 100%; text-align: center; }
-  .search .fl { line-height: 1.8; font-size: 13px; }
-  .search .fl a { margin: 0 6px; }
+  .search .fl { line-height: 1.8; font-size: 13px; white-space: normal; word-break: break-word; }
+  .search .fl a { display: inline-block; margin: 0 6px; }
   .search .fr { margin-top: 10px; }
   .search form input { width: calc(100% - 64px); max-width: 320px; height: 36px; padding: 0 10px; border: 1px solid #d7dde5; }
   .search form button { width: 56px; height: 36px; }
@@ -80,7 +82,7 @@ img { max-width: 100%; height: auto; }
   .f_img02 .ewm_d { margin: 12px auto; }
   .db { width: 100% !important; height: auto !important; padding: 10px 0; }
   .db p { text-align: center; margin: 0; }
-  .kefu { right: -205px !important; bottom: 10px !important; transition: right .25s ease; }
+  .kefu { right: -240px !important; bottom: 10px !important; transition: right .25s ease; }
   .kefu:hover, .kefu:focus-within { right: 0 !important; }
   .search-form { flex-direction: column; }
   .search-form button { min-height: 44px; }
