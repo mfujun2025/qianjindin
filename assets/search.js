@@ -12,7 +12,7 @@
 
   function render(query) {
     box.innerHTML = '<p class="search-empty">正在搜索…</p>';
-    fetch("/assets/search-index.json")
+    fetch("/qianjindin/assets/search-index.json")
       .then(function (r) { return r.json(); })
       .then(function (list) {
         var q = query.trim().toLowerCase();
