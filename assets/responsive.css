@@ -1,0 +1,95 @@
+/* 千斤顶.cn - 移动端与桌面端适配补丁 */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { -webkit-text-size-adjust: 100%; min-width: 0 !important; max-width: 100%; }
+body { overflow-x: hidden; }
+.header, .content, .footer, .sea, .tt { width: 100%; max-width: 960px; }
+img { max-width: 100%; height: auto; }
+.container { width: 100%; max-width: 960px; padding-left: 15px; padding-right: 15px; }
+
+/* 站内搜索 */
+.search-page { min-height: 60vh; }
+.search-form { display: flex; gap: 10px; align-items: stretch; }
+.search-form input { flex: 1 1 auto; height: 46px; padding: 0 14px; border: 1px solid #d7dde5; border-radius: 4px; }
+.search-form button { flex: 0 0 auto; min-width: 100px; border-radius: 4px; }
+.search-tip a { margin: 0 6px; color: #0d77e5; }
+.search-results { margin-top: 24px; }
+.search-results a { display: block; padding: 14px 16px; border-bottom: 1px solid #eee; color: #243244; text-decoration: none; background: #fff; }
+.search-results a:hover { background: #f4f9ff; color: #0d77e5; }
+.search-results strong { display: block; font-size: 16px; margin-bottom: 4px; }
+.search-results span { color: #777; font-size: 13px; line-height: 1.6; }
+.search-empty { text-align: center; color: #888; padding: 40px 0; }
+
+@media (max-width: 991px) {
+  .product .col-3, .product .col-9 { flex: 0 0 100%; max-width: 100%; width: 100%; }
+  .index_left_nav { margin-bottom: 18px; }
+  .pro_lists a { width: 33.333%; }
+  .nav { height: auto; }
+  .nav ul { display: flex; overflow-x: auto; overflow-y: hidden; padding: 0 10px; -webkit-overflow-scrolling: touch; }
+  .nav ul::-webkit-scrollbar { height: 0; }
+  .nav ul li { float: none !important; flex: 0 0 auto; }
+  .nav ul li a { height: 52px; line-height: 52px; padding: 0 14px; font-size: 15px; white-space: nowrap; }
+  .nav ul li dl { display: none !important; }
+}
+
+@media (max-width: 768px) {
+  .row > .col-3, .row > .col-9 { flex: 0 0 100% !important; max-width: 100% !important; width: 100% !important; }
+  .side_nav { margin-bottom: 20px; }
+  .top { height: auto; line-height: 1.8; font-size: 12px; padding: 6px 0; }
+  .top .fl, .top .fr { float: none !important; display: block; text-align: center; }
+  .headerq { height: auto; }
+  #logo .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  #logo .logo { float: none !important; order: 1; flex: 0 0 auto; }
+  #logo .logo img { margin-top: 0; max-width: 180px; }
+  #logo .tel { float: none !important; order: 2; background: none; width: auto; height: auto; padding: 0; text-align: right; }
+  #logo .tel span { padding-left: 0; font-size: 13px; }
+  #logo .tel span i { padding-left: 0; font-size: 18px; line-height: 1.4; }
+  #logo .company { float: none !important; order: 3; flex: 0 0 100%; border: 0; height: auto; margin: 10px 0 0; padding: 0; text-align: center; }
+  #logo .company h2 { font-size: 20px !important; line-height: 1.5; }
+  .nav { height: auto; }
+  .nav ul { display: flex; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; padding: 0 8px; }
+  .nav ul::-webkit-scrollbar { height: 0; }
+  .nav ul li { float: none !important; flex: 0 0 auto; }
+  .nav ul li a { height: 46px; line-height: 46px; padding: 0 14px; font-size: 15px; white-space: nowrap; }
+  .nav ul li dl { display: none !important; }
+  .search { height: auto; padding: 12px 0; }
+  .search .fl, .search .fr { float: none !important; display: block; width: 100%; text-align: center; }
+  .search .fl { line-height: 1.8; font-size: 13px; }
+  .search .fl a { margin: 0 6px; }
+  .search .fr { margin-top: 10px; }
+  .search form input { width: calc(100% - 64px); max-width: 320px; height: 36px; padding: 0 10px; border: 1px solid #d7dde5; }
+  .search form button { width: 56px; height: 36px; }
+  .product, .ys, .index-about, .index-news, .index-case { padding-top: 32px !important; padding-bottom: 32px !important; }
+  .pro_lists a { width: 50%; padding: 0 6px; }
+  .pro_lists a p { font-size: 14px; }
+  .index-news .fl, .index-news .fr { float: none !important; width: 100% !important; margin-bottom: 28px; }
+  .index-news dl { display: flex; gap: 12px; align-items: center; }
+  .index-news dt { flex: 0 0 84px; }
+  .index-news dd { flex: 1 1 auto; }
+  .adv .fl, .adv .fr { float: none !important; width: 100% !important; text-align: center; margin-bottom: 12px; }
+  .adv .fr p { font-size: 16px; }
+  .content-1 .fl, .content-1 .fr, .content-2 .fl, .content-2 .fr { float: none !important; width: 100% !important; text-align: center; }
+  .content-1 h2, .content-2 h2 { text-align: left; }
+  .index-about .content .fl, .index-about .content .fr { float: none !important; width: 100% !important; }
+  .index-about .content .fr { padding-top: 20px; }
+  .ny .fl, .ny .fr, .index-pro .fl, .index-pro .fr, .pro .img, .pro .text { float: none !important; width: 100% !important; max-width: 100% !important; }
+  .ny .contact, .index-pro .contact { width: 100% !important; }
+  .xg-pro ul li, .xg-news ul li, .list-2 ul li { width: 100% !important; margin-right: 0 !important; }
+  .pro-content .info { overflow-x: auto; }
+  .f_menu a { display: inline-block; padding: 4px 8px; font-size: 13px; }
+  .f_con .f_p, .f_con .f_img02 { float: none !important; width: 100% !important; text-align: center; }
+  .f_img02 .ewm_d { margin: 12px auto; }
+  .db { width: 100% !important; height: auto !important; padding: 10px 0; }
+  .db p { text-align: center; margin: 0; }
+  .kefu { right: -205px !important; bottom: 10px !important; transition: right .25s ease; }
+  .kefu:hover, .kefu:focus-within { right: 0 !important; }
+  .search-form { flex-direction: column; }
+  .search-form button { min-height: 44px; }
+}
+
+@media (max-width: 480px) {
+  #logo .logo img { max-width: 150px; }
+  #logo .company h2 { font-size: 17px !important; }
+  .pro_lists a { width: 100%; }
+  .index-case .content ul li { width: 50%; }
+  .swiper-button-prev, .swiper-button-next { display: none; }
+}
